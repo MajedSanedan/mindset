@@ -37,24 +37,22 @@ php artisan serve
 ## 🚀 Available Routes
 
 * `/` → **Home Page**
-* `/classes` → **classes page**
-* `/subjects` → **subjects page**
+* `/posts` → **posts list page**
+* `/post/create` → **create post page**
 * `/dashboard` → **dashboard page**
 
 
 
 ---
-# Project Readme
-
-## Password Reset Test
-- To test the "Forgot Password" functionality, you need to create a new user via the **Register** page using a real email address.
-- After creating the user, you can test the password reset process.
-
 ## Dashboard Code
 - The dashboard code is located in the file: `dashboard-old`.
 
-## AI in UI Design
-- Artificial Intelligence (AI) was used in designing the user interfaces to provide a smoother and more user-friendly experience.
+## posts list buton in dashboard
+- The button go to link /posts
+
+## posts page 
+- list of post 
+- button to go to create new post 
 
 
 

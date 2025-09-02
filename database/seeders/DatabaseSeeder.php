@@ -20,8 +20,13 @@ class DatabaseSeeder extends Seeder
         //     'email' => 'test@example.com',
         // ]);
  
-        $this->call(ClasseSeeder::class);
-        $this->call(SubjectSeeder::class);
+       
+        $this->call([
+            // ClasseSeeder::class,
+            // SubjectSeeder::class,
+            // CategorySeeder::class,
+            PostSeeder::class,
+        ]);
  
     }
 

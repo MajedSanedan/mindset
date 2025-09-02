@@ -122,6 +122,10 @@
 
         <div class="py-12 ">
         <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+             <a href="/posts" class="btn custom-btn btn-classes">
+                <i class="fas fa-users icon"></i>
+                <span>posts list</span>
+            </a>
             <div >
                  <div class="container ">
         <h1><i class="fas fa-chalkboard-teacher"></i> نظام إدارة التعلم</h1>
